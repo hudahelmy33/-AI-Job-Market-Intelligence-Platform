@@ -1,9 +1,19 @@
-# Extra dependencies for the SQL, model, statistics and notebook steps.
+# Extra dependencies for SQL, data modeling, statistics, visualization, and notebooks.
 # Install together with requirements.txt:
 #   python -m pip install -r requirements.txt -r requirements-analysis.txt
-scikit-learn
+
+# Data & Database
 sqlalchemy
 pyodbc
+
+# Machine Learning & Persistence
+scikit-learn
 joblib
+
+# Visualization & Statistics
 matplotlib
+seaborn
+
+# Notebooks
 jupyter
+ipykernel
